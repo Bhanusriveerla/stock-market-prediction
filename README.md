@@ -11,10 +11,10 @@ Comparison of machine learning, deep learning and time-series models on SBI stoc
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate      # Windows: .venv\\Scripts\\activate
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python download\_data.py
-python run\_all.py
+python download_data.py
+python run_all.py
 ```
 
 Metrics, plots and forecasts are saved in `results/`.
